@@ -54,9 +54,9 @@ This would generally mean you're the owner of the server, or a moderator / admin
 
   Pasting this link would let you invite your bot to the test server you've created.
 
-  :::info
-  Discord might ask you to login again, even if you're already logged into Discord. This is just part of Discord's security requirements.
-  :::
+  
+  | Discord might ask you to login again, even if you're already logged into Discord. This is just part of Discord's security requirements.|
+  |----|
 
 
 - Select your test server from dropdown **Add to Server** , when the screen shows up.
@@ -76,9 +76,9 @@ This would generally mean you're the owner of the server, or a moderator / admin
  
 To do this, you've to make a POST request to an API endpoint provided by Discord.
 
-You could use `curl` or `httpie` CLI tools. [Discord official documentation](https://discord.com/developers/docs/interactions/slash-commands#registering-a-command) uses Python 3.
+You could use `curl` or [`httpie`](https://httpie.io/) CLI tools. [Discord official documentation](https://discord.com/developers/docs/interactions/slash-commands#registering-a-command) uses Python 3.
 
-We are using a REST client, [Insomnia](https://insomnia.rest/), here (similar to [Postman](https://www.postman.com/product/rest-client/), but way cooler :sunglasses:  ).
+We are using a desktop REST client, [Insomnia](https://insomnia.rest/), here (similar to [Postman](https://www.postman.com/product/rest-client/), but way cooler :sunglasses:  ).
 
 - Set up an environment or workspace in Insomnia / Postman
 - Add these variables with the corresponding values:
@@ -87,7 +87,7 @@ We are using a REST client, [Insomnia](https://insomnia.rest/), here (similar to
    {
      "discord_url": "https://discord.com",
      /* Replace with your application ID from Discord*/
-     "app_id": "845790496349093958",
+     "app_id": "125790496349093958",
      /* Guild ID of the test server */
      "dev_server_id": "123456783456798667"
    }
@@ -163,15 +163,12 @@ We are using a REST client, [Insomnia](https://insomnia.rest/), here (similar to
   ![](https://i.imgur.com/8gbLItv.png)
 
 
-:::info
+
 In Discord, there are two main types of slash commands - guild or server specific command, and global command.
 
 We registered guild specific command as they show up in Discord instantly. But global commands can take up to an hour to show up in Discord, after registering these.
 
-For testing, use guild specific commands. Once you release your bot and other servers might want to use it, move to global slash commands.
-
-For more information, check out Discord developer documentation on Slash Commands.
-:::
+For development & testing, use guild specific commands. Once you release your bot and other servers might want to use it, move to global slash commands. For more information, check out Discord developer documentation on Slash Commands.
   
  ### Setting up Deno Deploy
  
@@ -264,9 +261,9 @@ Once we have these environment variables set up, proceed with deploying the app 
 
  - Click **Continue**, and in the next screen, enter link to entry file from github.
 
-   :::danger
-   Note that Deno Deploy needs the file **entrypoint** to your app, not just a link to the github repo.
-   :::
+   
+   | Note that Deno Deploy needs the file **entrypoint** to your app, not just a link to the github repo |
+   |---|
 
    In our case, it's `https://github.com/indiainvestments/slash_commands/blob/main/src/gitbook_commands.ts`
 
