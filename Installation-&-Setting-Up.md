@@ -1,24 +1,3 @@
----
-tags: github
-title: How to set up Wiki Search bot
-description: A step-by-step guide for setting up wiki search bot
----
-# Requirements for environment variables
-
-```bash
-GITBOOK_TOKEN
-GITBOOK_API_URL
-TOKEN
-GITBOOK_SPACE_ID
-PUBLIC_KEY
-```
-
-These environment variables are needed.
-
-`TOKEN` and `PUBLIC_KEY` can be obtained from Discord Developer Portal
-
----
-
 # Setting up Discord Developer Portal
 
 ### Creating the Discord Slash Command Bot
