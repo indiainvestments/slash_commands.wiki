@@ -272,7 +272,7 @@ Once we have these environment variables set up, proceed with deploying the app 
 
     ![](https://i.imgur.com/YMPv6vs.png)
 
-   You might also want to fork the repo first, in which case the path to the entry point would be slightly different: `<forked repo link>/blob/main/src/gitbook_commands.ts`
+   If you're not a maintainer of the repository, you might have to fork the repo first, in which case the path to the entry point would be slightly different: `https://github.com/<your github username>/slash_commands/blob/main/src/gitbook_commands.ts`
 
    Once it's been successfully linked, you can see it live in Deno Dashboard
 
